@@ -1,5 +1,5 @@
 # Introduction #
-Story Inspector is a tool intended to aid in the revision process for works of fiction. Using natural language processing (NLP) techniques, it will help to automate certain types of review and analysis. It is not intended to replace the need for beta readers or editors, although it might be able to pick up some tasks traditionally performed by those individuals. It should also be able to deliver data that human reviewers either never or inconsistently provide.
+Story Inspector is a tool intended to aid in the revision process for works of fiction. Using natural language processing (NLP) techniques, it will help to automate certain types of review and analysis. It is not intended to replace the need for beta readers or editors, although it might be able to pick up some tasks traditionally performed by those individuals. It should also be able to deliver data that human reviewers either do not or inconsistently provide.
 
 ## Things it is not ##
 * A spell or grammar checker
@@ -12,11 +12,12 @@ Story Inspector is a tool intended to aid in the revision process for works of f
 * Report on sentence, paragraph and chapter length variety and patterns
 * Analyze how much and how often dialogue is used in a story
 * Analyze how often and extensively action "beats" punctuate dialogue
+* Detect repetitive beats
 * Report on the variety of verbs used in action beats
 * Report on the use of cliched phrases
 * Report on repeated phrases or actions throughout a story
 * Find indirect presentations of action or thoughts "I thought, I remembered, I saw, etc"
-* It will detect swifties," Mitchell declared authoritatively
+* "It will detect swifties," Mitchell declared authoritatively.
 * Find and tag $5, $10 and $15 words
 * Identify the percentage of the book devoted to different POVs in multi-POV books
 * Detect and tag uses of parallelism
@@ -25,6 +26,8 @@ Story Inspector is a tool intended to aid in the revision process for works of f
 # Requirements #
 ## Must Have ##
 * Platform to make it easy to develop new reports or analyses
+** Some support for non-technical users to customize and mix analyses
+** Technical users can submit code to project
 * Collection of useful reports and analyses
 * Free for anyone to use
 * Integration with prominent free word processor
@@ -47,10 +50,29 @@ Story Inspector is a tool intended to aid in the revision process for works of f
 * Way to share a custom collection of analyzers
 * Way to mark comment or tag as "fixed" or "ignored"
 * Analyzers that constantly re-evaluate as the document is changed
+* Way for users to create custom analyzers and use them with the plugin without needing to submit them to the project
 
 # Design #
 ## UI & Editor Integration ##
+Conceivably this project could exist as a standalone program that consumes documents and produces reports or modified versions of those documents. However, it will definitely be easier to use if integrated with a word processor. Building a custom word processor to use with the program seems overkill for the project. Making such a word processor competitive with other available options such that users would want to actually draft or even revise their documents using it would be difficult.
+
+Given this, there are three word processors I considered. LibreOffice, Microsoft Word and Scrivener. 
+
+### Scrivener ###
+Scrivener does not appear to support third party plugins from what I could determine. I think this project is well suited for Scrivener, given that program's popularity among fiction writers and it's full set of features which optimize writing fiction. Potentially this project could be integrated with it at some point in the future if that becomes viable.
+
+### Microsoft Word ###
+Microsoft Word is the world's most popular word processor[citation needed] and does support third party plugin development. However, such plugins must be developed in .NET languages and the options for NLP libraries in .NET are limited.
+
+More importantly, Word is not a free program. Given that this is an open source project meant to be available to all, making it only accessible through a private, paid word processor seems counter-intuitive. Potentially a version of this project that integrates with Word could be developed in the future.
+
+### LibreOffice ###
+LibreOffice is the world's most popular open source word processor[citation super needed, is OpenOffice still a thing?]. It has support for third party plugins. It is free for anyone to download and use. It supports creating and editing Microsoft Word documents. So this project will initially be supported as a plugin for LibreOffice.
+
 ## NLP Solution & Language Selection ##
+There are a number of prominent open source NLP libraries that I considered using. Specifically, the ones from this website! [[https://opensource.com/business/15/7/five-open-source-nlp-tools]]
+
+
 ## Platformization ##
 ## Core Concepts ##
 ### Tags ###
