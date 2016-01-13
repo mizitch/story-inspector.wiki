@@ -72,9 +72,15 @@ LibreOffice is the world's most popular open source word processor[citation supe
 ## NLP Solution & Language Selection ##
 There are a number of prominent open source NLP libraries that I considered using. Specifically, the ones from this website! [[https://opensource.com/business/15/7/five-open-source-nlp-tools]]
 
+Given the choice of integrating with LibreOffice above, using one of the two Java libraries seemed appropriate. While working with Python would have been possible, it seems that the creation of LibreOffice plugins in Python is less supported or at least less well documented. While I considered using a different JVM language like Scala or Clojure, I have a limited time to get this project off the ground and already have a ton of experience writing Java and writing it idiomatically. To use Scala or Clojure I would have to learn a new language, learn how to write in that language idiomatically, learn a new library and learn how to integrate with a Java library while still using the language idiomatically. I would also have to figure out how to write a LibreOffice plugin effectively in a different JVM language.
+
+So I'll use Java. As of yet I am still undecided as to whether to use Stanford's Core NLP or Apache's OpenNLP.
 
 ## Platformization ##
+
+
 ## Core Concepts ##
+### Analyzer ###
 ### Tags ###
 ### Metadata ###
 ### Reports ###
