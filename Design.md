@@ -26,7 +26,7 @@ Story Inspector is a tool intended to aid in the revision process for works of f
 # Requirements #
 ## Must Have ##
 * Platform to make it easy to develop new reports or analyses
-** Some support for non-technical users to customize and mix analyses
+**  Some support for non-technical users to customize and mix analyses
 ** Technical users can submit code to project
 * Collection of useful reports and analyses
 * Free for anyone to use
