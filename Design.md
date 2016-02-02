@@ -59,7 +59,7 @@ Conceivably this project could exist as a standalone program that consumes docum
 Given this, there are three word processors I considered. LibreOffice, Microsoft Word and Scrivener. 
 
 ### Scrivener ###
-Scrivener does not appear to support third party plugins from what I could determine. I think this project is well suited for Scrivener, given that program's popularity among fiction writers and it's full set of features which optimize writing fiction. Potentially this project could be integrated with it at some point in the future if that becomes viable.
+Scrivener does not appear to support third party plugins from what I could determine. I think this project is well suited for Scrivener, given that program's popularity among fiction writers and it's focus on providing a variety of tools for fiction writers. Potentially this project could be integrated with it in the future.
 
 ### Microsoft Word ###
 Microsoft Word is the world's most popular word processor[citation needed] and does support third party plugin development. However, such plugins must be developed in .NET languages and the options for NLP libraries in .NET are limited.
@@ -77,7 +77,12 @@ Given the choice of integrating with LibreOffice above, using one of the two Jav
 So I'll use Java. As of yet I am still undecided as to whether to use Stanford's Core NLP or Apache's OpenNLP.
 
 ## Platformization ##
+If I can get others to contribute reports it helps the project in a few different ways.
+1. Less work for me to do!
+2. A better product for that particular writer. Certain metrics and analyses will matter more or less to individual writers. Maybe one writer wants to eliminate all swifties. Maybe another is fine with swifties but has trouble with pacing and hates cliches.
+3. Fosters a sense of community where writers can trade tips and techiniques by developing analyzers that help in following that technique
 
+So, the question becomes how to best support allowing others to develop analyzers. Since this is an open source project, developers will be able to contribute analyzers directly to the code base. However, we also want options for non-technical users. Additionally, options for contributors to create analyzers that they can use and share without having to submit them to the project would be ideal.
 
 ## Core Concepts ##
 ### Analyzer ###
