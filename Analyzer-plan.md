@@ -1,3 +1,5 @@
+[[Analyzer types]]
+
 Proposed Analyzers. '+' means not required for initial release
 
 ### Dialogue ###
