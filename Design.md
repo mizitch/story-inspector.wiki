@@ -7,7 +7,7 @@ Story Inspector is a tool intended to aid in the revision process for works of f
 * A document fixer (support for automatic or recommended fixes is not planned)
 
 ## Wishlist for story inspector ##
-[[Analyzer Wish List]]
+[[Analyzer Wishlist]]
 
 # Requirements #
 ## Must Have ##
