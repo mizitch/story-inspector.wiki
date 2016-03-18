@@ -30,7 +30,6 @@ Proposed Analyzers. '+' means not required for initial release
 
 
 ### Words ###
-* Report on the use of cliched phrases
 * Find indirect presentations of action or thoughts "I thought, I remembered, I saw, etc"
 * Adverb use/frequency (can exclude certain adverbs, like quickly, etc if desired)
 * Profanity frequency
@@ -45,7 +44,10 @@ Proposed Analyzers. '+' means not required for initial release
 * + missed contraction opportunity detection
 
 
-### Sentences ###
+### Sentences & Phrases ###
+* + Purple prose detector
+* Adjective phrase detector
+* Report on the use of cliched phrases
 * + Analyze sentence/phrase complexity.
 * Exclamation point and interrobang?! frequency
 * As and -ing phrase frequency
