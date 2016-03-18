@@ -1,3 +1,5 @@
+[[Analyzer plan]]
+
 ## definitely achievable ##
 * Report on sentence, paragraph and chapter length variety and patterns (pacing maybe)
 * Analyze how much and how often dialogue is used in a story
