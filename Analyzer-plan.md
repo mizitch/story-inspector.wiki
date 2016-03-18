@@ -46,7 +46,7 @@ Proposed Analyzers. '+' means not required for initial release
 
 ### Sentences & Phrases ###
 * + Purple prose detector
-* Adjective phrase detector
+* + Adjective phrase detector
 * Report on the use of cliched phrases
 * + Analyze sentence/phrase complexity.
 * Exclamation point and interrobang?! frequency
