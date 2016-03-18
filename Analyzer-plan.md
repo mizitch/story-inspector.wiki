@@ -50,6 +50,8 @@ Proposed Analyzers. '+' means not required for initial release
 * Report on the use of cliched phrases
 * + Analyze sentence/phrase complexity.
 * Exclamation point and interrobang?! frequency
+* Question frequency
+* Ellipsis frequency
 * As and -ing phrase frequency
 * sentence fragment frequency
 * run on sentence frequency
